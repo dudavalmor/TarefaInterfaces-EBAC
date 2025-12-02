@@ -1,5 +1,6 @@
 package br.com.edvalmor;
 
-public class PessoaJuridica {
-
+public class PessoaJuridica extends Pessoa{
+	
+	private String cnpj;
 }
